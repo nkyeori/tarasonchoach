@@ -1,0 +1,278 @@
+.test p{color:var(--muted);font-size:14px}
+    .test strong{display:block;margin-bottom:8px}
+    /* FAQ */
+    .faq{max-width:900px;margin:0 auto}
+    .faq dt{font-weight:700;margin-top:12px}
+    .faq dd{margin:6px 0 12px;color:var(--muted)}
+    /* Footer */
+    footer{margin-top:36px;text-align:center;padding:20px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    footer .small{color:var(--muted);font-size:13px}
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .testimonials{grid-template-columns:1fr}
+      .motive{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+      .motive img{height:140px}
+      header{flex-direction:column;align-items:flex-start}
+      nav{width:100%;justify-content:flex-end}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">FT</div>
+        <div>
+          <h1>Тренер Тарас Галущак</h1>
+          <div style="color:var(--muted);font-size:13px">Онлайн тренування • Харчування • Підтримка</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Послуги</a>
+        <a href="#packages">Пакети</a>
+        <a href="#motive">Мотивація</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-left">
+          <h2>Індивідуальні програми тренувань та харчування для жінок і чоловіків</h2>
+          <p>Персональний підхід, реальні результати та щоденна підтримка. Підготую план під твої цілі: схуднення, набір м'язової маси або тонус.</p>
+          <div class="cta-row">
+            <a class="btn" href="https://t.me/FitnessOnlineCoachBot" target="_blank" aria-label="Записатися через Telegram">
+              <!-- telegram svg -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><path d="M120,0C53.7,0,0,53.7,0,120s53.7,120,120,120s120-53.7,120-120S186.3,0,120,0z M174.1,82.7l-22.1,104.1c-1.7,7.7-6.4,9.6-12.9,6l-35.7-26.4l-17.2,16.5c-1.9,1.9-3.5,3.5-7.1,3.5l2.5-36.1l65.7-59.3c2.9-2.5-0.6-3.9-4.5-1.4l-81.1,51.1l-34.9-11c-7.6-2.4-7.7-7.6,1.6-11.3l136.4-52.5C172.5,74.6,176.6,77.2,174.1,82.7z"/></svg>
+              Реєстрація в боті
+            </a>
+            <a class="btn secondary" href="#packages">Переглянути пакети</a>
+          </div>
+
+          <div style="margin-top:18px;color:var(--muted);font-size:14px">
+            Працюю з клієнтами будь-якої статі, різного рівня підготовки і цілей.
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <img src="file:///C:/Users/samira/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/Kim%20Lina/IMG_0697.PNG" class="trainer-photo">
+          <div style="margin-top:12px;color:var(--muted);font-size:14px">
+            <strong>Тарас Галущак</strong><br>
+            Сертифікований фітнес-тренер • Спеціалізація: трансформації тіла, реабілітація, харчування.
+          </div>
+        </div>
+      </section>
+
+      <!-- Що отримаєш -->
+      <section id="services">
+        <h3 class="section-title">Що ти отримаєш</h3>
+        <div class="grid" style="margin-top:18px">
+          <div class="feature">
+            <img src="https://images.unsplash.com/photo-1594737625785-c5c8c88dc96c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8a1f6c2c3f5d7b6a8e7b4b43" alt="" style="width:64px;height:64px;border-radius:8px;object-fit:cover;display:block;margin:0 auto">
+            <h4>Персональні тренування</h4>
+            <p>Програма під тебе: домашній чи заловий формат, з урахуванням графіку та рівня.</p>
+          </div>
+          <div class="feature">
+            <img src="https://images.unsplash.com/photo-1604908815600-3a661dad8b53?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.
+
+3&s=abc123" alt="" style="width:64px;height:64px;border-radius:8px;object-fit:cover;display:block;margin:0 auto">
+            <h4>Індивідуальне харчування</h4>
+            <p>План харчування з урахуванням переваг, алергій і способу життя — без суворих дієт.</p>
+          </div>
+          <div class="feature">
+            <img src="https://images.unsplash.com/photo-1573497161122-7d3c1b05b3d4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=def456" alt="" style="width:64px;height:64px;border-radius:8px;object-fit:cover;display:block;margin:0 auto">
+            <h4>Підтримка 24/7</h4>
+            <p>Чат-підтримка, корекції плану та мотивація — я поруч протягом усього курсу.</p>
+          </div>
+          <div class="feature">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=ghi789" alt="" style="width:64px;height:64px;border-radius:8px;object-fit:cover;display:block;margin:0 auto">
+            <h4>Вимірювані результати</h4>
+            <p>Прогрес у сантиметрах, вазі, силових показниках та самопочутті — все під контролем.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Пакети -->
+      <section id="packages">
+        <h3 class="section-title">Пакети послуг</h3>
+        <div class="packages" style="margin-top:18px">
+          <div class="pkg">
+            <h4>Харчування (4 тижні)</h4>
+            <div class="price">₴2,000</div>
+            <ul>
+              <li>Персональна програма харчування</li>
+              <li>Підтримка в чаті 24/7</li>
+              <li>Контроль результату</li>
+              <li>Доступ до тг каналу</li>
+            </ul>
+            <a class="btn buy" href="https://t.me/FitnessOnlineCoachBot" target="_blank">Записатися в боті</a>
+          </div>
+
+          <div class="pkg" style="border:2px solid rgba(255,255,255,0.03)">
+            <h4>Тренування (4 тижні)</h4>
+            <div class="price">₴2,000</div>
+            <ul>
+              <li>Персональна програма тренувань</li>
+              <li>Підтримка в чаті 24/7</li>
+              <li>Відеоаналіз техніки</li>
+              <li>Доступ до тг каналу</li>
+            </ul>
+            <a class="btn buy" href="https://t.me/FitnessOnlineCoachBot" target="_blank">Записатися в боті</a>
+          </div>
+
+          <div class="pkg">
+            <h4>All In (4 тижні)</h4>
+            <div class="price">від ₴3,500</div>
+            <ul>
+              <li>Тренування + харчування + супровід</li>
+              <li>Індивідуальні цілі (реабілітація, підготовка)</li>
+              <li>Відеоаналіз техніки</li>
+              <li>Контроль результату</li>
+              <li>Доступ до тг каналу</li>
+            </ul>
+            <a class="btn buy" href="https://t.me/FitnessOnlineCoachBot" target="_blank">Обговорити в боті</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Мотиваційна галерея -->
+      <section id="motive">
+        <h3 class="section-title">Мотивація — до результату</h3>
+        <div class="motive" style="margin-top:18px">
+          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=img1" alt="Мотивація">
+          <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=img2" alt="Мотивація">
+          <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=img3" alt="Мотивація">
+        </div>
+      </section>
+
+      <!-- Відгуки -->
+      <section aria-label="Відгуки" style="margin-top:36px">
+        <h3 class="section-title">Відгуки клієнтів</h3>
+        <div class="testimonials" style="margin-top:18px">
+          <div class="test">
+            <strong>Олена, 28</strong>
+            <p>За 8 тижнів я скинула 7 кг, з'явилася енергія і звичка тренуватись. План харчування був під мій смак — без страждань.</p>
+          </div>
+          <div class="test">
+            <strong>Андрій, 34</strong>
+            <p>Набрав м'язову масу і навчився правильно харчуватися. Тренер аналізував техніку по відео й коригував програму.</p>
+          </div>
+          <div class="test">
+            <strong>Марина, 41</strong>
+            <p>Підтримка у чаті допомагала не здаватися. План працював навіть при моєму щільному графіку роботи.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section style="margin-top:36px">
+        <h3 class="section-title">Питання — відповіді</h3>
+        <dl class="faq" style="margin-top:18px">
+          <dt>Чи підходить програма для початківців?</dt>
+          <dd>Так — кожна програма адаптується під рівень. Є варіанти для новачків та просунутих.</dd>
+
+          <dt>Чи потрібні спортивні тренажери?</dt>
+          <dd>Роблю програми як для дому (без обладнання), так і для залу — з урахуванням доступного інвентарю.</dd>
+
+          <dt>Як проходить спілкування?</dt>
+          <dd>Через Telegram-бота та особисті повідомлення: обговорення мети, відправка вимірів, відеоаналіз техніки.</dd>
+        </dl>
+      </section>
+
+      <!-- Контакт -->
+      <section id="contact" style="margin-top:36px;text-align:center">
+        <h3 class="section-title">Готовий(а) почати?</h3>
+        <p style="color:var(--muted);max-width:720px;margin:8px auto 18px">Натисни «Реєстрація в боті» або напиши в Instagram — домовимось про старт і зробимо перший зважувальний рух до мети.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a class="btn" href="https://t.me/FitnessOnlineCoachBot" target="_blank" aria-label="Відкрити бот">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><path d="M120,0C53.7,0,0,53.7,0,120s53.7,120,120,120s120-53.7,120-120S186.3,0,120,0z M174.1,82.7l-22.1,104.1c-1.7,7.7-6.4,9.6-12.9,6l-35.7-26.4l-17.2,16.5c-1.9,1.9-3.5,3.5-7.1,3.5l2.5-36.1l65.7-59.3c2.9-2.5-0.6-3.9-4.5-1.4l-81.1,51.1l-34.9-11c-7.6-2.4-7.7-7.6,1.6-11.3l136.4-52.5C172.5,74.6,176.6,77.2,174.1,82.7z"/></svg>
+            Реєстрація в боті
+          </a>
+          <a class="btn secondary" href="https://instagram.com/taras.galushchak" target="_blank">@taras.galushchak</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="small">© <span id="year"></span> Тарас Галущак — персональні тренування та харчування</div>
+    </footer>
+  </div>
+</body>
+</html>
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Онлайн тренер — персональні програми для жінок і чоловіків</title>
+  <meta name="description" content="Індивідуальні тренування, план харчування, підтримка 24/7 — для клієнтів будь-якого віку. Запис через Telegram-бота." />
+  <style>
+    :root{
+      --bg:#0b1220; --card:#0f1724; --accent:#00a8e8; --accent-2:#ff7a59; --muted:#98a0ad; --text:#e6eef8;
+      --radius:12px;
+      --container:1100px;
+      --shadow: 0 8px 30px rgba(2,8,23,0.6);
+      --glass: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#06101a 0%,var(--bg) 100%);
+      color:var(--text);-webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--container);margin:28px auto;padding:20px}
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:18px;
+      padding:18px;border-radius:14px;background:rgba(255,255,255,0.02);
+      box-shadow:var(--shadow);backdrop-filter: blur(6px);
+    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .brand .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4fd8ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#042233;font-size:20px}
+    .brand h1{font-size:18px;margin:0}
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,0.02);color:var(--text)}
+    .hero{
+      display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:28px;align-items:center;
+      background:var(--glass);padding:28px;border-radius:14px;
+    }
+    .hero-left h2{font-size:32px;margin:0 0 8px}
+    .hero-left p{color:var(--muted);margin:0 0 18px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700;
+      color:#042233;background:var(--accent);box-shadow:0 6px 18px rgba(0,168,232,0.14);
+    }
+    .btn.secondary{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,0.06)}
+    .btn svg{width:20px;height:20px;display:block;fill:#fff}
+    .hero-right{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    .trainer-photo{width:100%;border-radius:10px;height:260px;object-fit:cover}
+    /* Features */
+    section{margin-top:36px}
+    h3.section-title{font-size:20px;margin:0 0 18px;text-align:center}
+    .grid{display:grid;gap:18px;grid-template-columns:repeat(4,1fr)}
+    .feature{background:var(--card);padding:18px;border-radius:12px;text-align:center}
+    .feature h4{margin:12px 0 6px;font-size:16px}
+    .feature p{color:var(--muted);font-size:14px;margin:0}
+    /* Packages */
+    .packages{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+    .pkg{flex:1 1 240px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;min-width:220px}
+    .pkg h4{margin:0 0 6px}
+    .pkg .price{font-weight:800;font-size:20px;color:var(--accent-2);margin:8px 0}
+    .pkg ul{list-style:none;padding:0;margin:8px 0;color:var(--muted)}
+    .pkg li{padding:6px 0;border-top:1px dashed rgba(255,255,255,0.02)}
+    .pkg .buy{margin-top:10px;display:inline-block}
+    /* Motivation gallery */
+    .motive{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .motive img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+    /* Testimonials */
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .test{background:var(--card);padding:14px;border-radius:12px}
